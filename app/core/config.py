@@ -1,9 +1,12 @@
 from functools import lru_cache
-from typing import Literal
+from typing import Final, Literal
 from urllib.parse import quote_plus
 
 from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+EMBEDDING_MODEL: Final[str] = "text-embedding-3-small"
+EMBEDDING_DIMENSION: Final[int] = 1536
 
 
 class Settings(BaseSettings):
